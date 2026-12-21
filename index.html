@@ -151,6 +151,19 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px;bord
 .filebtn{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;cursor:pointer;font-size:16px}.lzfail{opacity:.15}
 .stabs{display:flex;gap:4px;margin-top:18px;border-bottom:1px solid var(--line)}.stabs a{padding:10px 14px;min-height:44px;color:var(--mute);font-weight:600;border-bottom:3px solid transparent;margin-bottom:-1px}.stabs a.on{color:var(--acc);border-color:var(--acc)}
 .seg4{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:10px}.seg4 button{font-size:14px}
+.pill.resv{background:var(--bluebg);color:var(--blue)}.badge.rv{background:var(--blue);color:light-dark(#fff,#0e1a12)}.kcard.resv{border-color:color-mix(in srgb,var(--blue) 40%,var(--line))}
+.sec small{font-size:14px;font-weight:400;color:var(--mute);margin-left:8px}
+.pipe-empty{background:var(--tint2);border:1px dashed var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}.pipe-empty p{margin:0;color:var(--mute);font-size:15px}.pipe-empty b{color:var(--ink)}
+.steps{display:flex;gap:6px;list-style:none;padding:0;margin:12px 0 0}.steps li{flex:1;text-align:center;font-size:14px;color:var(--mute);padding:6px 4px;border-radius:99px;background:var(--tint2);border:1px solid var(--line)}
+.steps li.done{color:var(--acc);background:var(--tint);border-color:transparent}.steps li.on{background:var(--acc);color:var(--onacc);font-weight:700;border-color:transparent}.steps li.on:nth-child(2){background:var(--blue);color:light-dark(#fff,#0e1a12)}.steps li.on.fin{background:var(--gold);color:light-dark(#fff,#1a1206)}
+.pflow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;margin-top:10px;padding:10px 4px}
+.pflow div{padding:0 8px;min-width:0}.pflow span,.pflow small{display:block;font-size:13px;color:var(--mute)}.pflow b{display:block;font-size:clamp(15px,4.2vw,20px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pflow i{font-style:normal;color:var(--mute);font-size:20px}.pflow .cur b{color:var(--acc)}
+.pdiff{margin:6px 2px 0;font-size:14px;color:var(--mute)}.qd{display:block;font-size:13px;color:var(--mute)}
+.qcard{margin-top:14px;background:var(--tint2);border:1px solid var(--line);border-radius:16px;padding:12px 14px}.qh{display:flex;align-items:center;gap:10px}.qh b{font-size:17px}.qh span{flex:1;font-size:14px;color:var(--mute)}.qcard .facts{margin-top:10px}.qcard .kmemo{background:var(--card);margin-top:10px}
+.ctabs{margin-top:4px;overflow-x:auto;scrollbar-width:none}.ctabs a{white-space:nowrap;padding:10px 12px}.tsub{margin:12px 0 10px;color:var(--mute);font-size:14px}.tsub b{color:var(--ink)}
+.kids{display:flex;flex-wrap:wrap;gap:2px 10px}.kids span{white-space:nowrap}
+.cklist{display:flex;flex-direction:column;gap:8px}.ck{flex-direction:row;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer}.ck:has(input:checked){border-color:var(--blue);background:var(--bluebg)}
+.ck input{width:22px;height:22px;min-height:0;padding:0;flex:none;accent-color:var(--blue)}.ck>span{display:flex;flex-direction:column;min-width:0}.ck b{font-size:16px}.ck small{font-size:13px;color:var(--mute)}
 .rchips{flex-wrap:nowrap;padding-bottom:6px}.rchips .chipb{flex:none;white-space:nowrap}
 .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}@media(max-width:600px){.rgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}}
 .rt{position:relative;border-radius:12px;overflow:hidden;background:var(--tint);aspect-ratio:3/4}.rt a{display:block;height:100%}.rt img{width:100%;height:100%;object-fit:cover;display:block}
@@ -162,7 +175,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px;bord
 .refimg{aspect-ratio:auto;max-height:none;height:auto;max-width:none;background:none;border-radius:0;text-align:center}.refimg img{display:inline-block;width:auto;height:auto;max-width:100%;max-height:72vh;border-radius:16px;object-fit:contain}
 .navb{display:grid;place-items:center;min-width:44px;min-height:44px;border-radius:12px;font-size:24px;color:var(--ink)}.navb.off{opacity:.25}
 .rsend{margin-top:14px}.rsend label{font-weight:600;color:var(--ink)}.rsend select{flex:1}
-.ro [data-act=add],.ro [data-act=edit],.ro [data-act=del],.ro [data-act=pick],.ro [data-act=photo],.ro [data-act=delphoto],.ro [data-act=ndel],.ro [data-act=scadd],.ro [data-act=scedit],.ro [data-act=scdefault],.ro [data-act=shotadd],.ro [data-act=shotedit],.ro [data-act=shotdel],.ro [data-act=up],.ro [data-act=down],.ro .addc,.ro #nf,.ro .vote,.ro .rsend,.ro .hero [data-act=settings]{display:none!important}
+.ro [data-act=short],.ro [data-act=shortpick],.ro [data-act=quote],.ro [data-act=add],.ro [data-act=edit],.ro [data-act=del],.ro [data-act=pick],.ro [data-act=photo],.ro [data-act=delphoto],.ro [data-act=ndel],.ro [data-act=scadd],.ro [data-act=scedit],.ro [data-act=scdefault],.ro [data-act=shotadd],.ro [data-act=shotedit],.ro [data-act=shotdel],.ro [data-act=up],.ro [data-act=down],.ro .addc,.ro #nf,.ro .vote,.ro .rsend,.ro .hero [data-act=settings]{display:none!important}
 .ro .seg,.ro [data-act=like],.ro [data-act=prop],.ro [data-act=rpick],.ro [data-f]{pointer-events:none}
 </style>
 <main id="view"><p class="empty">불러오는 중…</p></main>
@@ -204,10 +217,13 @@ const fbApp=initializeApp({apiKey:"AIzaSyDwYNL8tNRqLqU9qU8ilm89ZqfRyLqSVYE",auth
 const auth=getAuth(fbApp);
 let fs;try{fs=initializeFirestore(fbApp,{localCache:persistentLocalCache({tabManager:persistentMultipleTabManager(),cacheSizeBytes:300*1024*1024})})}catch(e){fs=initializeFirestore(fbApp,{})}
 {
-const CATS=[
-{id:'venue',g:'book',n:'예식장',m:12,pts:['인접역','홀 분위기','대관료/꽃장식','식대(1인)','최소보증인원','식사 형태','주차']},
+const ALLC=[
+{id:'venue',g:'book',n:'예식장',m:12,pipe:true,pts:['인접역','홀 분위기','대관료/꽃장식','식대(1인)','최소보증인원','식사 형태','주차'],qpts:[['식대(1인)','식대(1인)'],['보증인원','최소보증인원'],['대관료/꽃장식','대관료/꽃장식'],['혜택·서비스','']]},
 {id:'meet',g:'book',n:'상견례 장소',m:10,pts:['1인 가격','룸 여부','위치','주차']},
-{id:'sdm',g:'book',n:'스드메',m:9,pts:['패키지 구성','스튜디오','드레스샵','메이크업','추가금']},
+{id:'studio',g:'book',n:'스튜디오',m:9,par:'sdm',pts:['촬영 스타일','촬영 시간·컷 수','원본·보정본','앨범·액자','추가금']},
+{id:'dress',g:'book',n:'드레스',m:9,par:'sdm',pts:['드레스 스타일','촬영용 벌 수','본식 드레스','피팅비','추가금']},
+{id:'hm',g:'book',n:'헤어/메이크업',m:9,par:'sdm',pts:['담당 원장·실장','촬영일 포함','본식 포함','얼리 스타트','추가금']},
+{id:'sdm',g:'book',n:'스드메 패키지',tn:'패키지',m:9,par:'sdm',legacy:true,pts:['패키지 구성','스튜디오','드레스샵','메이크업','추가금']},
 {id:'snap',g:'book',n:'본식 스냅·영상',m:8,pts:['작가','원본 제공','보정 장수','영상 포함']},
 {id:'trip',g:'book',n:'신혼여행',m:6,pts:['기간','항공','숙소','1인 경비']},
 {id:'ring',g:'book',n:'웨딩밴드·예물',m:4,pts:['브랜드','소재','각인','제작 기간']},
@@ -226,7 +242,10 @@ const CATS=[
 {id:'gift',g:'dec',n:'답례품',m:1,pts:['품목','단가','수량']},
 {id:'bouquet',g:'dec',n:'부케·포토테이블',m:1,pts:['꽃 종류','사진','받을 사람']}
 ];
-const G={book:'예약할 것',dec:'정할 것'},ST={todo:'시작 전',doing:'알아보는 중',done:'확정'};
+let CATS=ALLC.filter(c=>!c.legacy);
+const PAR={sdm:{n:'스드메',p:'스튜디오·드레스·헤어/메이크업을 탭마다 따로 비교하고 확정해요.'}};
+const G={book:'예약할 것',dec:'정할 것'},ST={todo:'시작 전',doing:'알아보는 중',resv:'예약 진행',done:'확정'};
+const stKeys=c=>c&&c.pipe?['todo','doing','resv','done']:['todo','doing','done'];
 const STL=(c,k)=>k==='doing'&&c&&c.g==='dec'?'정하는 중':ST[k];
 const CATR=['풀밭·정원','숲·나무길','바다·해변','노을·석양','야경·도심','실내·스튜디오','하늘·야외','건물·야외','호수·강변'];
 const REFS=[["001",0,0,405,560],["002",0,0,386,560],["003",0,0,408,560],["004",0,0,407,560],["005",0,0,420,547],["006",0,0,420,547],["007",0,0,410,560],["008",0,0,420,547],["009",0,0,420,547],["010",0,0,405,560],["011",0,0,420,541],["012",0,0,405,560],["013",0,0,405,560],["014",0,0,420,537],["015",0,0,420,487],["016",0,0,412,560],["017",0,0,406,560],["018",0,0,420,548],["019",0,0,420,553],["020",0,0,420,547],["021",0,0,420,486],["022",0,0,407,560],["023",0,0,420,404],["024",0,0,420,357],["025",0,0,405,560],["026",0,0,420,544],["027",0,0,420,547],["028",0,0,405,560],["029",0,0,405,560],["030",0,0,405,560],["031",0,0,411,560],["032",0,1,411,560],["033",0,1,411,560],["034",0,1,420,463],["035",0,1,420,508],["036",0,1,420,497],["037",0,1,418,560],["038",0,1,413,560],["039",0,1,413,560],["040",0,1,420,461],["041",0,1,420,538],["042",0,1,414,560],["043",0,1,416,560],["044",0,1,413,560],["045",0,1,413,560],["046",0,1,420,376],["047",1,0,390,560],["048",1,0,389,560],["049",1,0,390,560],["050",1,0,420,544],["051",1,0,420,481],["052",1,0,420,547],["053",1,0,405,560],["054",1,1,416,560],["055",1,1,416,560],["056",1,1,359,560],["057",1,1,414,560],["058",2,0,420,547],["059",2,0,420,546],["060",2,0,405,560],["061",2,0,416,560],["062",2,0,412,560],["063",2,0,420,546],["064",2,0,420,547],["065",2,0,412,560],["066",2,0,420,394],["067",2,0,420,546],["068",2,0,403,560],["069",2,1,390,560],["070",2,1,414,560],["071",2,1,416,560],["072",2,1,413,560],["073",3,0,420,549],["074",3,0,413,560],["075",3,0,406,560],["076",3,0,411,560],["077",3,0,420,549],["078",3,0,405,560],["079",3,0,405,560],["080",3,0,410,560],["081",3,1,420,520],["082",3,1,420,439],["083",3,1,413,560],["084",4,0,410,560],["085",4,0,410,560],["086",5,0,416,560],["087",5,0,420,358],["088",5,0,301,560],["089",5,0,405,560],["090",5,0,406,560],["091",5,0,413,560],["092",5,0,420,547],["093",5,1,413,560],["094",5,1,414,560],["095",6,0,420,543],["096",6,0,420,547],["097",6,0,395,560],["098",6,0,393,560],["099",6,0,420,547],["100",6,1,414,560],["101",6,1,418,560],["102",6,1,413,560],["103",6,1,413,560],["104",6,1,420,559],["105",6,1,413,560],["106",7,0,390,560],["107",7,0,406,560],["108",8,0,420,544],["109",8,1,414,560]].map(([no,c,k,w,h])=>({no,cat:CATR[c],kind:k?'추가':'기존',w,h}));
@@ -243,7 +262,7 @@ const S={meta:{},cats:{},cands:{},notes:{},votes:{},scenes:{},shots:{},picks:{},
 const DB={collection:c=>({onSnapshot:(ok,bad)=>onSnapshot(collection(fs,c),ok,bad)}),doc:p=>{const[c,i]=p.split('/');return{set:o=>setDoc(doc(fs,c,i),o),delete:()=>deleteDoc(doc(fs,c,i))}}};
 const BLANK='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
 const LZ=k=>k?`src="${BLANK}" data-lz="${esc(k)}"`:'';
-let me='local',AS=null,USER=null,mode='wait',pend=false,sortMode='add',SNAPAT='',refCat='',refFil='all';
+let me='local',cmpAll=false,AS=null,USER=null,mode='wait',pend=false,sortMode='add',SNAPAT='',refCat='',refFil='all';
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CU=n=>{try{return window.claude&&window.claude.use?Promise.resolve(window.claude.use(n)).catch(()=>null):Promise.resolve(null)}catch(e){return Promise.resolve(null)}};
@@ -251,9 +270,10 @@ const use=(n,ms)=>Promise.race([CU(n),new Promise(r=>setTimeout(()=>r(null),ms))
 const sid=s=>String(s).replace(/[^A-Za-z0-9_-]/g,'').slice(0,60)||'x';
 const nid=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const won=n=>{n=+n||0;if(!n)return'—';return n>=10000?+(n/10000).toFixed(1)+'억':n.toLocaleString('ko-KR')+'만원'};
-const pay=k=>k?(+k.deal||+k.price||0):0;
-const off=k=>{const p=+k.price||0,d=+k.deal||0;return p&&d&&d<p?{amt:p-d,pct:Math.round((p-d)/p*100)}:null};
-const priceLine=k=>{const p=+k.price||0,d=+k.deal||0,o=off(k);if(!p&&!d)return'가격 미정';if(d)return `예약 ${won(d)}${o?` <s>${won(p)}</s> <em class="save">-${o.pct}%</em>`:''}`;return `정가 ${won(p)}`};
+const pay=k=>k?(+k.deal||+k.quote||+k.price||0):0;
+const off=k=>{const p=+k.price||0,d=+k.deal||+k.quote||0;return p&&d&&d<p?{amt:p-d,pct:Math.round((p-d)/p*100)}:null};
+const isShort=k=>!!k&&k.stage==='resv';
+const priceLine=k=>{const p=+k.price||0,d=+k.deal||0,q=+k.quote||0,o=off(k),cut=o?` <s>${won(p)}</s> <em class="save">-${o.pct}%</em>`:'';if(!p&&!d&&!q)return isShort(k)?'견적 대기':'가격 미정';if(d)return `예약 ${won(d)}${cut}`;if(q)return `견적 ${won(q)}${cut}`;return `정가 ${won(p)}${isShort(k)?' · 견적 대기':''}`};
 const okd=s=>/^\d{4}-\d{2}-\d{2}$/.test(s||'');
 const pd=s=>{const[y,m,d]=String(s).split('-').map(Number);return new Date(y,m-1,d)};
 const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
@@ -262,11 +282,15 @@ const dday=s=>Math.round((pd(s)-today())/864e5);
 const fmt=s=>{if(!okd(s))return'';const d=pd(s);return `${d.getFullYear()}.${d.getMonth()+1}.${d.getDate()} (${'일월화수목금토'[d.getDay()]})`};
 const ago=t=>{const m=Math.round((Date.now()-(+t||0))/6e4);if(m<1)return'방금';if(m<60)return m+'분 전';if(m<1440)return Math.round(m/60)+'시간 전';const d=new Date(+t);return `${d.getMonth()+1}.${d.getDate()}`};
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2400)};
-const catOf=id=>CATS.find(c=>c.id===id);
+const catOf=id=>ALLC.find(c=>c.id===id);
 const cd=id=>S.cats[id]||{};
 const candsOf=id=>Object.entries(S.cands).map(([k,v])=>({...v,id:k})).filter(x=>x.cat===id).sort((a,b)=>(a.at||0)-(b.at||0));
+const shortOf=id=>candsOf(id).filter(isShort);
 const chosenOf=id=>{const k=cd(id).chosen;return k&&S.cands[k]?{...S.cands[k],id:k}:null};
-const stOf=c=>chosenOf(c.id)?'done':(cd(c.id).st||(candsOf(c.id).length?'doing':'todo'));
+const stOf=c=>{if(chosenOf(c.id))return'done';const s=cd(c.id).st;if(s)return s==='resv'&&!c.pipe?'doing':s;if(c.pipe&&shortOf(c.id).length)return'resv';return candsOf(c.id).length?'doing':'todo'};
+const legacyUsed=c=>!!(candsOf(c.id).length||cd(c.id).chosen||+cd(c.id).plan||cd(c.id).memo);
+const kidsOf=p=>CATS.filter(c=>c.par===p);
+const grpSt=p=>{const L=kidsOf(p).map(stOf);return L.every(s=>s==='done')?'done':L.some(s=>s!=='todo')?'doing':'todo'};
 const dueOf=c=>{const v=cd(c.id).due;if(okd(v))return v;const w=(S.meta.main||{}).date;if(!okd(w))return'';const d=pd(w);d.setMonth(d.getMonth()-c.m);return ymd(d)};
 const dueTxt=s=>{if(!s)return'마감 미정';const n=dday(s);return n<0?`${-n}일 지남`:n===0?'오늘까지':`${n}일 남음`};
 const notesOf=id=>Object.entries(S.notes).map(([k,v])=>({...v,id:k})).filter(n=>n.cand===id).sort((a,b)=>(a.at||0)-(b.at||0));
@@ -305,34 +329,57 @@ function vHome(){
 }
 function vGroup(g){
  return `<header class="ph-h"><h1>${G[g]}</h1><p>${g==='book'?'업체를 비교하고 계약할 항목이에요. 후보를 모아 사진을 올리고 함께 골라요.':'두 사람이 의논해서 정할 항목이에요. 선택지를 후보로 올려두고 의견을 나눠요.'}</p></header>
- <div class="grid">${CATS.filter(c=>c.g===g).map(c=>{const st=stOf(c),ch=chosenOf(c.id),n=candsOf(c.id).length,due=dueOf(c);
- return `<a class="ccard" href="#c-${c.id}">${catCover(c)}<div class="cb"><div class="t"><b>${esc(c.n)}</b><span class="pill ${st}">${STL(c,st)}</span></div><p>${ch?'✓ '+esc(ch.name):n?`후보 ${n}개 비교 중`:'아직 후보 없음'}</p>${st==='done'?'':`<p class="due ${due&&dday(due)<0?'late':''}">${dueTxt(due)}</p>`}</div></a>`}).join('')}</div>`;
+ <div class="grid">${CATS.filter(c=>c.g===g&&(!c.par||kidsOf(c.par)[0]===c)).map(c=>c.par?grpCard(c.par):(()=>{const st=stOf(c),ch=chosenOf(c.id),n=candsOf(c.id).length,sl=c.pipe?shortOf(c.id).length:0,due=dueOf(c);
+ return `<a class="ccard" href="#c-${c.id}">${catCover(c)}<div class="cb"><div class="t"><b>${esc(c.n)}</b><span class="pill ${st}">${STL(c,st)}</span></div><p>${ch?'✓ '+esc(ch.name):sl?`예약 진행 ${sl}곳 · 후보 ${n}개`:n?`후보 ${n}개 비교 중`:'아직 후보 없음'}</p>${st==='done'?'':`<p class="due ${due&&dday(due)<0?'late':''}">${dueTxt(due)}</p>`}</div></a>`})()).join('')}</div>`;
+}
+function grpCard(p){
+ const ks=kidsOf(p),st=grpSt(p),dn=ks.filter(x=>stOf(x)==='done').length,dues=ks.filter(x=>stOf(x)!=='done').map(dueOf).filter(Boolean).sort(),due=dues[0]||'';
+ const k=ks.map(x=>chosenOf(x.id)).find(ph1)||ks.flatMap(x=>candsOf(x.id)).find(ph1);
+ return `<a class="ccard" href="#c-${ks[0].id}">${k?cover(k,'cv'):mono(PAR[p].n,'cv')}<div class="cb"><div class="t"><b>${esc(PAR[p].n)}</b><span class="pill ${st}">${st==='doing'&&dn?`${dn}/${ks.length} 확정`:STL(null,st)}</span></div><p class="kids">${ks.map(x=>{const ch=chosenOf(x.id),n=candsOf(x.id).length;return `<span>${esc(x.tn||x.n)} ${ch?'<b class="gold">✓</b>':n?n+'곳':'—'}</span>`}).join('')}</p>${st==='done'?'':`<p class="due ${due&&dday(due)<0?'late':''}">${dueTxt(due)}</p>`}</div></a>`;
 }
 function candCard(k){
  const sc=score(k.id),isC=cd(k.cat).chosen===k.id;
- return `<a class="kcard ${isC?'chosen':''}" href="#p-${esc(k.id)}">${cover(k,'kc')}${isC?'<span class="badge">확정</span>':''}<div class="kb"><b>${esc(k.name)}</b>${k.area?`<span class="loc"> - ${esc(k.area)}</span>`:''}<p>${priceLine(k)}</p><p class="meta">${sc.n?'<span class="hrt">♥ '+sc.avg.toFixed(1)+'</span>':'♡ 점수 없음'} · 의견 ${notesOf(k.id).length}</p></div></a>`;
+ return `<a class="kcard ${isC?'chosen':isShort(k)?'resv':''}" href="#p-${esc(k.id)}">${cover(k,'kc')}${isC?'<span class="badge">확정</span>':isShort(k)?'<span class="badge rv">예약 진행</span>':''}<div class="kb"><b>${esc(k.name)}</b>${k.area?`<span class="loc"> - ${esc(k.area)}</span>`:''}<p>${priceLine(k)}</p><p class="meta">${sc.n?'<span class="hrt">♥ '+sc.avg.toFixed(1)+'</span>':'♡ 점수 없음'} · 의견 ${notesOf(k.id).length}</p></div></a>`;
 }
-function cmpTable(c,cs){
- const R=[['정가',k=>won(k.price)],['예약 금액',k=>won(k.deal)],['할인',k=>{const o=off(k);return o?`<span class="save">-${won(o.amt)} (${o.pct}%)</span>`:'—'}],...c.pts.map(p=>[p,k=>esc((k.facts||{})[p]||'—')]),['우리 점수',k=>{const s=score(k.id);return s.n?'<span class="hrt">♥ '+s.avg.toFixed(1)+'</span>':'—'}]];
- return `<h2 class="sec">한눈에 비교</h2><div class="scroll"><table class="cmp" style="min-width:${120+cs.length*120}px"><thead><tr><th></th>${cs.map(k=>`<th><a href="#p-${esc(k.id)}">${esc(k.name)}</a>${k.area?`<span class="loc"> - ${esc(k.area)}</span>`:''}</th>`).join('')}</tr></thead><tbody>${R.map(([l,f])=>`<tr><td>${esc(l)}</td>${cs.map(k=>`<td>${f(k)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+function cmpTable(c,cs,title,tool){
+ const Q=c.pipe?[['견적',k=>+k.quote?`<b>${won(k.quote)}</b>${okd(k.qdate)?`<small class="qd">${fmt(k.qdate)}</small>`:''}`:(isShort(k)?'견적 대기':'—')]]:[];
+ const QF=c.pipe?(c.qpts||[]).map(([p])=>['견적 · '+p,k=>esc((k.qfacts||{})[p]||'—')]):[];
+ const R=[['정가',k=>won(k.price)],...Q,['예약 금액',k=>won(k.deal)],[c.pipe?'정가 대비':'할인',k=>{const o=off(k);return o?`<span class="save">-${won(o.amt)} (${o.pct}%)</span>`:'—'}],...QF,...c.pts.map(p=>[p,k=>esc((k.facts||{})[p]||'—')]),['우리 점수',k=>{const s=score(k.id);return s.n?'<span class="hrt">♥ '+s.avg.toFixed(1)+'</span>':'—'}]];
+ return `<h2 class="sec">${title||'한눈에 비교'}</h2>${tool||''}<div class="scroll"><table class="cmp" style="min-width:${120+cs.length*120}px"><thead><tr><th></th>${cs.map(k=>`<th><a href="#p-${esc(k.id)}">${esc(k.name)}</a>${k.area?`<span class="loc"> - ${esc(k.area)}</span>`:''}</th>`).join('')}</tr></thead><tbody>${R.map(([l,f])=>`<tr><td>${esc(l)}</td>${cs.map(k=>`<td>${f(k)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 function vCat(id){
- const c=catOf(id);if(!c)return nf();
+ let c=catOf(id);if(c&&c.legacy&&!CATS.includes(c))c=kidsOf(c.par)[0];if(!c)return nf();id=c.id;
  const d=cd(id),st=stOf(c),ch=chosenOf(id),cs=candsOf(id);
  if(sortMode==='price')cs.sort((a,b)=>(pay(a)||1e9)-(pay(b)||1e9));else if(sortMode==='score')cs.sort((a,b)=>score(b.id).avg-score(a.id).avg);
+ const P=c.par&&PAR[c.par],head=P?`<header class="ph-h"><h1>${esc(P.n)}</h1><p>${esc(P.p)}</p></header>
+ <div class="stabs ctabs" role="tablist">${kidsOf(c.par).map(x=>`<a href="#c-${x.id}" class="${x.id===id?'on':''}" role="tab" aria-selected="${x.id===id}">${esc(x.tn||x.n)}${stOf(x)==='done'?' <span class="gold">✓</span>':''}</a>`).join('')}</div>
+ <p class="tsub"><b>${esc(c.n)}</b> · 보통 예식 ${c.m}개월 전쯤 예약해요</p>`:`<header class="ph-h"><h1>${esc(c.n)}</h1><p>보통 예식 ${c.m}개월 전쯤 ${c.g==='book'?'예약해요':'정해요'}</p></header>`;
  return `<a class="back" href="#${c.g==='book'?'book':'decide'}">‹ ${G[c.g]}</a>
- <header class="ph-h"><h1>${esc(c.n)}</h1><p>보통 예식 ${c.m}개월 전쯤 ${c.g==='book'?'예약해요':'정해요'}</p></header>
- <div class="seg" role="group" aria-label="진행 상태">${Object.keys(ST).map(k=>`<button data-act="st" data-v="${k}" class="${st===k?'on':''}" aria-pressed="${st===k}">${STL(c,k)}</button>`).join('')}</div>
+ ${head}
+ <div class="seg ${c.pipe?'seg4':''}" role="group" aria-label="진행 상태">${stKeys(c).map(k=>`<button data-act="st" data-v="${k}" class="${st===k?'on':''}" aria-pressed="${st===k}">${STL(c,k)}</button>`).join('')}</div>
  <div class="fields"><label>마감일<input type="date" id="f-due" data-f="due" value="${esc(dueOf(c))}"></label><label>예산 (만원)<input type="number" id="f-plan" inputmode="numeric" data-f="plan" value="${esc(d.plan||'')}" placeholder="예: 2000"></label></div>
  <label class="memo">우리 메모<textarea id="f-memo" data-f="memo" rows="2" placeholder="원하는 조건, 상담 일정, 서로 합의한 것">${esc(d.memo||'')}</textarea></label>
  <p class="hint"><b>비교 포인트</b>${c.pts.map(esc).join(' · ')}</p>
  ${id==='photocon'?'<p class="hint"><b>레퍼런스</b><a href="#shoot" style="color:var(--acc);font-weight:600">촬영 레퍼런스</a>에서 둘이 고른 사진을 보고 컨셉을 정해요.</p>':''}
- ${id==='sdm'?'<p class="hint"><b>촬영 시안</b>스튜디오에 보낼 컷 목록은 <a href="#plan" style="color:var(--acc);font-weight:600">촬영 시안</a>에서 정리해요.</p>':''}
- <h2 class="sec">후보 ${cs.length}개${ch?` · <span class="gold">확정: ${esc(ch.name)}</span>`:''}</h2>
- ${cs.length>2?`<div class="sortbar"><label for="sortSel">정렬</label><select id="sortSel">${[['add','추가한 순'],['price','금액 낮은 순'],['score','점수 높은 순']].map(([v,l])=>`<option value="${v}" ${sortMode===v?'selected':''}>${l}</option>`).join('')}</select></div>`:''}
+ ${id==='studio'||id==='sdm'?'<p class="hint"><b>촬영 시안</b>스튜디오에 보낼 컷 목록은 <a href="#plan" style="color:var(--acc);font-weight:600">촬영 시안</a>에서 정리해요.</p>':''}
+ ${c.pipe?pipeBody(c,cs,ch):`<h2 class="sec">후보 ${cs.length}개${ch?` · <span class="gold">확정: ${esc(ch.name)}</span>`:''}</h2>
+ ${sortBar(cs)}
  <div class="grid">${cs.map(candCard).join('')}<button class="addc" data-act="add" data-cat="${id}"><span>+</span>후보 추가</button></div>
- ${cs.some(k=>/\(예시\)/.test(k.name))?'<p class="sample">(예시)가 붙은 후보는 화면 구성을 보여주는 샘플이에요. 지워도 돼요.</p>':''}
- ${cs.length>1?cmpTable(c,cs):''}`;
+ ${sampleNote(cs)}
+ ${cs.length>1?cmpTable(c,cs):''}`}`;
+}
+const sortBar=cs=>cs.length>2?`<div class="sortbar"><label for="sortSel">정렬</label><select id="sortSel">${[['add','추가한 순'],['price','금액 낮은 순'],['score','점수 높은 순']].map(([v,l])=>`<option value="${v}" ${sortMode===v?'selected':''}>${l}</option>`).join('')}</select></div>`:'';
+const sampleNote=cs=>cs.some(k=>/\(예시\)/.test(k.name))?'<p class="sample">(예시)가 붙은 후보는 화면 구성을 보여주는 샘플이에요. 지워도 돼요.</p>':'';
+function pipeBody(c,cs,ch){
+ const id=c.id,top=cs.filter(k=>isShort(k)||(ch&&k.id===ch.id)),rest=cs.filter(k=>!top.includes(k)),n=top.length,showAll=cmpAll||top.length<2,cl=showAll?cs:top;
+ const pickBtn=cs.length?`<button class="${n?'soft':'primary'}" data-act="shortpick" data-cat="${id}">${n?'예약 진행 고르기 수정':'예약 진행할 곳 고르기'}</button>`:'';
+ return `<h2 class="sec">예약 진행 ${n}곳${ch?` · <span class="gold">확정: ${esc(ch.name)}</span>`:`<small>${n>5?'5곳이 넘었어요. 조금 더 좁혀 보세요':'3~5곳 추려서 견적 받기'}</small>`}</h2>
+ ${n?`<div class="grid">${top.map(candCard).join('')}</div><div class="toolbar" style="margin-top:12px">${pickBtn}</div>`:`<div class="pipe-empty"><p>후보 중에 마음에 드는 곳을 <b>3~5곳</b> 골라 <b>예약 진행</b>으로 올려요. 올린 곳은 상담 후 <b>견적 금액</b>을 정가와 따로 적을 수 있어요.</p>${cs.length?pickBtn:'<p class="sample" style="margin:0">먼저 아래에 후보를 추가해 주세요.</p>'}</div>`}
+ <h2 class="sec">후보 ${rest.length}곳${n?'<small>예약 진행으로 올리지 않은 곳</small>':''}</h2>
+ ${sortBar(cs)}
+ <div class="grid">${rest.map(candCard).join('')}<button class="addc" data-act="add" data-cat="${id}"><span>+</span>후보 추가</button></div>
+ ${sampleNote(cs)}
+ ${cl.length>1?cmpTable(c,cl,showAll?'한눈에 비교':'예약 진행 비교',top.length>1?`<div class="sortbar"><button class="link-btn" data-act="cmpall">${cmpAll?'예약 진행만 보기':'전체 후보 비교 보기'}</button></div>`:''):''}`;
 }
 function notesBlock(id){
  const ns=notesOf(id);
@@ -348,28 +395,41 @@ function vCand(id){
  <div class="gal">${photos.length?`<div class="car" id="car" tabindex="0" aria-label="사진">${photos.map((p,i)=>`<figure><img class="bgb" ${LZ(p.replace(/^pf\//,'pt/'))} alt="" aria-hidden="true"><img class="fg" ${LZ(p)} alt="${esc(k.name)} 사진 ${i+1}"></figure>`).join('')}</div>`:`<div class="car-empty">${cover(k,'kc')}</div>`}
  <div class="galbar">${photos.length>1?`<button data-act="prev" aria-label="이전 사진">‹</button><span id="cnt">1 / ${photos.length}</span><button data-act="next" aria-label="다음 사진">›</button>`:''}<span class="sp"></span>${photos.length?'<button class="ghost" data-act="delphoto">이 사진 삭제</button>':''}<button class="soft" data-act="photo">사진 추가</button></div></div>
  <div class="kh"><h1>${esc(k.name)}</h1>${isC?'<span class="badge">확정</span>':''}</div>
- <p class="sub">${k.area?esc(k.area):''}${k.area&&k.by?' · ':''}${k.by?`<span data-uid="${esc(k.by)}">함께하는 사람</span>이 추가`:''}</p>
- <div class="price"><div><span>정가</span><b>${won(p)}</b></div><div><span>예약 금액</span><b>${dl?won(dl):'상담 전'}</b></div><div><span>할인</span><b class="${o?'save':''}">${o?`-${won(o.amt)} (${o.pct}%)`:p&&dl?(dl===p?'없음':'+'+won(dl-p)):'—'}</b></div></div>
+ <p class="sub">${c.par&&PAR[c.par]?`${esc(PAR[c.par].n)} · ${esc(c.tn||c.n)}${k.area||k.by?' · ':''}`:''}${k.area?esc(k.area):''}${k.area&&k.by?' · ':''}${k.by?`<span data-uid="${esc(k.by)}">함께하는 사람</span>이 추가`:''}</p>
+ ${c.pipe?pipeTop(k,c,isC):`<div class="price"><div><span>정가</span><b>${won(p)}</b></div><div><span>예약 금액</span><b>${dl?won(dl):'상담 전'}</b></div><div><span>할인</span><b class="${o?'save':''}">${o?`-${won(o.amt)} (${o.pct}%)`:p&&dl?(dl===p?'없음':'+'+won(dl-p)):'—'}</b></div></div>`}
  ${/^https:\/\//.test(k.link||'')?`<a class="link" href="${esc(k.link)}" target="_blank" rel="noopener">상세 링크 열기 ↗</a>`:''}
- <div class="acts"><button class="${isC?'soft':'primary'}" data-act="pick">${isC?'확정 취소':'이걸로 확정'}</button><button class="soft" data-act="edit">정보 수정</button><button class="ghost" data-act="del">삭제</button></div>
+ <div class="acts">${c.pipe&&!isC?(isShort(k)?'<button class="primary" data-act="pick">이걸로 확정</button><button class="soft" data-act="short">후보로 내리기</button>':'<button class="primary" data-act="short">예약 진행으로 올리기</button><button class="soft" data-act="pick">바로 확정</button>'):`<button class="${isC?'soft':'primary'}" data-act="pick">${isC?'확정 취소':'이걸로 확정'}</button>`}<button class="soft" data-act="edit">정보 수정</button><button class="ghost" data-act="del">삭제</button></div>
+ ${c.pipe&&(isShort(k)||isC||+k.quote)?quoteCard(k,c):''}
  ${k.memo?`<p class="kmemo">${esc(k.memo)}</p>`:''}
- ${c.pts.length?`<dl class="facts">${c.pts.map(p=>`<div><dt>${esc(p)}</dt><dd>${esc((k.facts||{})[p]||'—')}</dd></div>`).join('')}</dl>`:''}
+ ${factList(k,c)}
  <h2 class="sec">우리 점수</h2>
  <div class="vote"><span>내 점수</span>${[1,2,3,4,5].map(i=>`<button data-act="vote" data-v="${i}" class="${i<=mine?'on':''}" aria-label="${i}점">♥</button>`).join('')}</div>
  <p class="others">${vs.filter(v=>v.by!==me).map(v=>`<span data-uid="${esc(v.by)}">${mode==='snap'?'점수':'상대'}</span> <span class="hrt">${'♥'.repeat(Math.min(5,+v.v||0))}</span>`).join(' · ')||'아직 상대 점수가 없어요'}</p>
  ${notesBlock(id)}`;
 }
+function pipeTop(k,c,isC){
+ const p=+k.price||0,q=+k.quote||0,dl=+k.deal||0,stg=isC?2:isShort(k)?1:0,last=dl||q;
+ return `<ol class="steps" aria-label="진행 단계">${['후보','예약 진행','확정'].map((t,i)=>`<li class="${i<stg?'done':i===stg?'on'+(i===2?' fin':''):''}"${i===stg?' aria-current="step"':''}>${i<stg?'✓ ':''}${t}</li>`).join('')}</ol>
+ <div class="pflow"><div><span>정가</span><b>${won(p)}</b></div><i aria-hidden="true">›</i><div class="${q&&!dl?'cur':''}"><span>견적</span><b>${q?won(q):isShort(k)||isC?'대기':'—'}</b>${okd(k.qdate)?`<small>${fmt(k.qdate)}</small>`:''}</div><i aria-hidden="true">›</i><div class="${dl?'cur':''}"><span>예약 금액</span><b>${dl?won(dl):'계약 전'}</b></div></div>
+ ${p&&last&&last!==p?`<p class="pdiff">${last<p?`정가보다 <b class="save">${won(p-last)} (${Math.round((p-last)/p*100)}%)</b> 낮아요`:`정가보다 <b class="late">${won(last-p)}</b> 높아요`}</p>`:''}`;
+}
+function quoteCard(k,c){
+ const qf=k.qfacts||{},has=+k.quote||Object.values(qf).some(Boolean)||k.qmemo;
+ return `<section class="qcard" aria-label="견적"><div class="qh"><b>견적</b><span>${okd(k.qdate)?fmt(k.qdate)+' 받음':has?'':'아직 안 받았어요'}</span><button class="${has?'soft':'primary'}" data-act="quote">${has?'견적 수정':'견적 입력'}</button></div>
+ ${has?`<dl class="facts">${(c.qpts||[]).map(([p])=>`<div><dt>${esc(p)}</dt><dd>${esc(qf[p]||'—')}</dd></div>`).join('')}</dl>${k.qmemo?`<p class="kmemo">${esc(k.qmemo)}</p>`:''}`:'<p class="sample" style="margin:8px 0 0">상담에서 받은 견적 금액과 조건을 적어 두세요. 정가와 따로 저장돼요.</p>'}</section>`;
+}
+function factList(k,c){const f=k.facts||{},ex=Object.keys(f).filter(p=>!c.pts.includes(p)&&f[p]),L=[...c.pts,...ex];return L.length?`<dl class="facts">${L.map(p=>`<div><dt>${esc(p)}</dt><dd>${esc(f[p]||'—')}</dd></div>`).join('')}</dl>`:''}
 function shotCard(x,i){
  const p=tsrc(x.photo||''),lk=votesOf(x.id).length;
  return `<a class="kcard shot" href="#s-${esc(x.id)}">${p?`<img class="kc" ${LZ(p)} alt="">`:'<div class="kc ph"><span>참고 사진<br>없음</span></div>'}<span class="num">${i+1}</span><div class="kb"><b>${esc(x.title)}</b><p>${x.prio==='nice'?'있으면 좋음':'<span class="mustt">필수</span>'}${lk?` · <span class="hrt">♥ ${lk}</span>`:''} · 의견 ${notesOf(x.id).length}</p></div></a>`;
 }
 function vShoot(){
- const sc=scenesL(),all=shotsAll(),must=all.filter(x=>x.prio!=='nice').length,orph=orphans(),studio=chosenOf('sdm');
+ const sc=scenesL(),all=shotsAll(),must=all.filter(x=>x.prio!=='nice').length,orph=orphans(),studio=chosenOf('studio')||chosenOf('sdm');
  const props=propsList(),done=new Set((S.meta.props||{}).done||[]);
  const sec=(s,list,orphan)=>`<section class="scene"><div class="sh"><div><h2>${esc(s.name)}</h2>${s.outfit?`<p>${esc(s.outfit)} · ${list.length}컷</p>`:`<p>${list.length}컷</p>`}</div>${orphan?'':`<button class="ghost" data-act="scedit" data-id="${esc(s.id)}">씬 편집</button>`}</div>${s.memo?`<p class="smemo">${esc(s.memo)}</p>`:''}
  <div class="grid">${list.map(shotCard).join('')}${orphan?'':`<button class="addc" data-act="shotadd" data-scene="${esc(s.id)}"><span>+</span>컷 추가</button>`}</div></section>`;
  return `${stabs('plan')}<header class="ph-h"><h1>촬영 시안</h1><p>스튜디오에 보낼 촬영 시안을 씬(의상)별로 모아요. 참고 사진을 올리고 포즈·소품을 적어두면 전달용 목록이 자동으로 만들어져요.</p></header>
- <p class="sstat"><span><b>${sc.length}</b>씬</span><span><b>${all.length}</b>컷</span><span><b>${must}</b>필수</span><span>스튜디오 ${studio?'<b style="font-size:16px">'+esc(studio.name)+'</b>':'<a href="#c-sdm" style="color:var(--acc);font-weight:600">스드메에서 정하기</a>'}</span></p>
+ <p class="sstat"><span><b>${sc.length}</b>씬</span><span><b>${all.length}</b>컷</span><span><b>${must}</b>필수</span><span>스튜디오 ${studio?'<b style="font-size:16px">'+esc(studio.name)+'</b>':'<a href="#c-studio" style="color:var(--acc);font-weight:600">스튜디오 정하기</a>'}</span></p>
  <div class="toolbar"><button class="primary" data-act="copy">스튜디오 전달용 복사</button><button class="soft" data-act="scadd">+ 씬 추가</button></div>
  ${sc.length?sc.map(s=>sec(s,shotsOf(s.id))).join(''):`<div class="rows" style="margin-top:18px;padding:18px;text-align:center"><p class="empty" style="padding:0 0 10px">아직 씬이 없어요. 드레스 1·2, 한복, 캐주얼로 시작해 볼까요?</p><div><button class="primary" data-act="scdefault">기본 씬 4개 만들기</button></div></div>`}
  ${orph.length?sec({name:'미분류'},orph,true):''}
@@ -430,17 +490,17 @@ function vBudget(){
  const rows=CATS.map(c=>{const ch=chosenOf(c.id);return{c,ch,plan:+cd(c.id).plan||0,list:ch?+ch.price||0:0,real:pay(ch)}}).filter(r=>r.plan||r.real);
  const sum=f=>rows.reduce((s,r)=>s+f(r),0),sp=sum(r=>r.real),pl=sum(r=>r.plan),saved=sum(r=>r.ch&&off(r.ch)?off(r.ch).amt:0),pct=tot?Math.min(100,Math.round(sp/tot*100)):0;
  const diff=r=>r.plan&&r.real?(r.real===r.plan?'±0':(r.real>r.plan?'+':'-')+won(Math.abs(r.real-r.plan))):'—';
- return `<header class="ph-h"><h1>예산</h1><p>확정 금액은 확정한 후보의 예약 금액(없으면 정가)으로 계산돼요. 항목별 예산은 각 항목 화면에서 넣어요.</p></header>
+ return `<header class="ph-h"><h1>예산</h1><p>확정 금액은 확정한 후보의 예약 금액(없으면 견적 → 정가 순)으로 계산돼요. 항목별 예산은 각 항목 화면에서 넣어요.</p></header>
  <div class="bud"><div class="bnum"><span>확정 금액</span><b>${won(sp)}</b></div><div class="bnum"><span>할인으로 아낀 금액</span><b class="${saved?'save':''}">${won(saved)}</b></div><div class="bnum"><span>항목별 예산 합계</span><b>${won(pl)}</b></div><div class="bnum"><span>총 예산</span><b>${tot?won(tot):'<button class="link-btn" data-act="settings">정하기</button>'}</b></div></div>
  ${tot?`<div class="prog big"><div style="width:${pct}%"></div></div><p class="pl">총 예산의 ${pct}% 확정 · ${sp>tot?'<b class="late">'+won(sp-tot)+' 초과</b>':won(tot-sp)+' 남음'}</p>`:''}
- ${rows.length?'':'<p class="empty" style="margin-top:18px">항목 화면에서 예산을 넣거나 후보를 확정하면 여기에 모여요.</p>'}<table class="stack bt" ${rows.length?'':'hidden'}><thead><tr><th>항목</th><th class="n">예산</th><th class="n">정가</th><th class="n">예약 금액</th><th class="n">예산 대비</th></tr></thead><tbody>${rows.map(r=>`<tr><td><a href="#c-${r.c.id}"><b>${esc(r.c.n)}</b></a>${r.ch?`<small>${esc(r.ch.name)}</small>`:''}</td><td class="n">${won(r.plan)}</td><td class="n">${won(r.list)}</td><td class="n">${r.ch&&+r.ch.deal?won(r.ch.deal):'—'}</td><td class="n ${r.plan&&r.real>r.plan?'late':''}">${diff(r)}</td></tr>`).join('')}</tbody><tfoot><tr><td>합계</td><td class="n">${won(pl)}</td><td class="n">${won(sum(r=>r.list))}</td><td class="n">${won(sp)}</td><td></td></tr></tfoot></table>`;
+ ${rows.length?'':'<p class="empty" style="margin-top:18px">항목 화면에서 예산을 넣거나 후보를 확정하면 여기에 모여요.</p>'}<table class="stack bt" ${rows.length?'':'hidden'}><thead><tr><th>항목</th><th class="n">예산</th><th class="n">정가</th><th class="n">예약 금액</th><th class="n">예산 대비</th></tr></thead><tbody>${rows.map(r=>`<tr><td><a href="#c-${r.c.id}"><b>${esc(r.c.n)}</b></a>${r.ch?`<small>${esc(r.ch.name)}</small>`:''}</td><td class="n">${won(r.plan)}</td><td class="n">${won(r.list)}</td><td class="n">${r.ch&&+r.ch.deal?won(r.ch.deal):r.ch&&+r.ch.quote?won(r.ch.quote)+'<small>견적</small>':'—'}</td><td class="n ${r.plan&&r.real>r.plan?'late':''}">${diff(r)}</td></tr>`).join('')}</tbody><tfoot><tr><td>합계</td><td class="n">${won(pl)}</td><td class="n">${won(sum(r=>r.list))}</td><td class="n">${won(sp)}</td><td></td></tr></tfoot></table>`;
 }
 const nf=()=>`<p class="empty">찾을 수 없어요. <a href="#home" style="color:var(--acc)">홈으로</a></p>`;
 
 function render(force){
  const a=document.activeElement;
  if(!force&&a&&a.closest&&a.closest('#view')&&a.matches('input,textarea,select')){pend=true;return}
- pend=false;const h=route();
+ pend=false;const h=route();CATS=ALLC.filter(c=>!c.legacy||legacyUsed(c));
  $('#view').innerHTML=mode==='wait'?'<p class="empty">불러오는 중…</p>':mode==='login'?vLogin():mode==='denied'?vDenied():mode==='nodb'?'<div class="rows" style="margin-top:28px;padding:22px;text-align:center"><h2 style="margin:0 0 8px;font-size:20px">로그인하면 함께 쓰는 내용이 보여요</h2><p class="sample" style="font-size:15px;margin:0">초대받은 Claude 계정으로 로그인한 뒤 이 페이지를 새로고침해 주세요. 그래도 안 보이면 공유해준 사람에게 초대 권한을 확인해 달라고 해주세요.</p></div>':h==='book'?vGroup('book'):h==='decide'?vGroup('dec'):h==='budget'?vBudget():h==='shoot'?vRefs():h==='plan'?vShoot():h.startsWith('r-')?vRef(h.slice(2)):h.startsWith('c-')?vCat(h.slice(2)):h.startsWith('p-')?vCand(h.slice(2)):h.startsWith('s-')?vShot(h.slice(2)):vHome();
  document.querySelectorAll('#nav a').forEach(x=>x.classList.toggle('on',x.dataset.tab===tabOf(h)));
  const car=$('#car');if(car)car.addEventListener('scroll',()=>{const c=$('#cnt');if(c)c.textContent=`${curIdx()+1} / ${car.children.length}`},{passive:true});
@@ -464,6 +524,27 @@ const rmAsset=p=>{if(typeof p==='string'&&/^p:[\w-]+$/.test(p)){const id=p.slice
 async function dropThread(id){for(const n of notesOf(id))await del('notes',n.id);for(const[vid,v]of Object.entries(S.votes))if(v.cand===id)await del('votes',vid)}
 function setMode(){$('#mode').textContent=mode==='live'?'함께 편집 중':mode==='login'?'로그인이 필요해요':mode==='denied'?'접근 권한 없음':mode==='local'?'이 기기에만 저장돼요':mode==='nodb'?'로그인이 필요해요':mode==='snap'?`읽기 전용 · ${SNAPAT} 기준`:'불러오는 중…'}
 
+const backSt=(cat,skip)=>{const c=catOf(cat);return c&&c.pipe&&shortOf(cat).some(x=>x.id!==skip)?'resv':'doing'};
+async function setShort(cat,want){
+ const c=catOf(cat);for(const[id,on]of Object.entries(want)){const o=S.cands[id];if(!o||isShort(o)===on)continue;await put('cands',id,{...o,stage:on?'resv':''})}
+ if(!c||!c.pipe)return;const n=shortOf(cat).length,st=cd(cat).st||'';
+ if(n&&(!st||st==='todo'||st==='doing'))await put('cats',cat,{...cd(cat),st:'resv'});else if(!n&&st==='resv')await put('cats',cat,{...cd(cat),st:'doing'});
+}
+function openShort(cat){
+ const c=catOf(cat),cs=candsOf(cat);if(!c)return;
+ openM(`<h2>예약 진행할 곳 고르기</h2><p class="sample" style="margin:-6px 0 12px">3~5곳 정도 추려서 상담·견적을 받아요. 체크한 곳은 '예약 진행'으로 옮겨지고, 체크를 풀어도 적어둔 견적은 지워지지 않아요.</p>
+ <form id="shf" data-cat="${esc(cat)}"><div class="cklist">${cs.map(k=>{const s=score(k.id);return `<label class="ck"><input type="checkbox" name="k" value="${esc(k.id)}" ${isShort(k)?'checked':''}><span><span><b>${esc(k.name)}</b>${k.area?`<span class="loc"> - ${esc(k.area)}</span>`:''}</span><small>${priceLine(k)}${s.n?` · <span class="hrt">♥ ${s.avg.toFixed(1)}</span>`:''}${cd(cat).chosen===k.id?' · <span class="gold">확정</span>':''}</small></span></label>`}).join('')}</div>
+ <p class="sample" id="shn" role="status">${shortN(cs.filter(isShort).length)}</p>${btns}</form>`);
+}
+const shortN=n=>n?`${n}곳 선택${n>5?' · 5곳이 넘었어요':n<3?' · 3곳 이상 추천해요':''}`:'아직 고른 곳이 없어요';
+function openQuote(id){
+ const k=S.cands[id],c=k&&catOf(k.cat);if(!c)return;const qf=k.qfacts||{},f=k.facts||{};
+ openM(`<h2>견적 ${+k.quote?'수정':'입력'}</h2><p class="sample" style="margin:-6px 0 12px">${esc(k.name)}${+k.price?` · 정가 ${won(k.price)}`:''}</p><form id="qf" data-id="${esc(id)}">
+ <div class="two"><label>견적 금액 (만원)<input name="quote" type="number" inputmode="numeric" value="${esc(k.quote||'')}" placeholder="총 견적"></label><label>견적 받은 날<input name="qdate" type="date" value="${esc(okd(k.qdate)?k.qdate:ymd(today()))}"></label></div>
+ <small>정가와 따로 저장돼요. 예약 금액을 넣기 전까지는 예산에 견적 금액이 들어가요.</small>
+ ${(c.qpts||[]).map(([p,src],i)=>`<label>${esc(p)}<input name="q${i}" value="${esc(qf[p]||'')}" placeholder="${src&&f[src]?'정가 정보: '+esc(f[src]):''}"></label>`).join('')}
+ <label>견적 메모<textarea name="qmemo" rows="3" placeholder="계약금, 유효 기간, 추가 조건 등">${esc(k.qmemo||'')}</textarea></label>${btns}</form>`);
+}
 function openM(html){$('#modal').innerHTML=`<div class="sheet" role="dialog" aria-modal="true">${html}</div>`;$('#modal').hidden=false;const f=$('#modal input:not([type=file]):not([type=radio]),#modal textarea');if(f)f.focus()}
 function closeM(){$('#modal').hidden=true;$('#modal').innerHTML='';if(pend)render(true)}
 const btns=`<div class="acts"><button type="button" class="ghost" data-act="close">취소</button><button class="primary">저장</button></div>`;
@@ -471,8 +552,9 @@ function openForm(cat,id){
  const c=catOf(cat);if(!c)return;const k=id?S.cands[id]||{}:{};
  openM(`<h2>${id?'후보 정보 수정':esc(c.n)+' 후보 추가'}</h2><form id="kf" data-cat="${cat}" data-id="${esc(id||'')}">
  <label>이름<input name="name" required maxlength="80" value="${esc(k.name||'')}" placeholder="${c.g==='book'?'업체·장소 이름':'선택지 이름'}"></label>
- <div class="two"><label>정가 (만원)<input name="price" type="number" inputmode="numeric" value="${esc(k.price||'')}"></label><label>예약 금액 (만원)<input name="deal" type="number" inputmode="numeric" value="${esc(k.deal||'')}" placeholder="상담·계약 후"></label></div>
- <small>예약 금액은 상담·계약으로 실제 내기로 한 금액이에요. 비워두면 정가로 계산해요.</small>
+ ${c.par?`<label>탭<select name="cat">${kidsOf(c.par).map(x=>`<option value="${x.id}" ${x.id===cat?'selected':''}>${esc(x.n)}</option>`).join('')}</select></label>`:''}
+ <div class="two"><label>정가 (만원)<input name="price" type="number" inputmode="numeric" value="${esc(k.price||'')}"></label><label>예약 금액 (만원)<input name="deal" type="number" inputmode="numeric" value="${esc(k.deal||'')}" placeholder="${c.pipe?'계약 후':'상담·계약 후'}"></label></div>
+ <small>${c.pipe?'예약 금액은 계약한 최종 금액이에요. 비워두면 견적 → 정가 순으로 계산해요. 견적은 예약 진행 단계에서 따로 적어요.':'예약 금액은 상담·계약으로 실제 내기로 한 금액이에요. 비워두면 정가로 계산해요.'}</small>
  <div class="two"><label>지역<input name="area" value="${esc(k.area||'')}"></label><label>링크<input name="link" type="url" value="${esc(k.link||'')}" placeholder="https://"></label></div>
  ${c.pts.map((p,i)=>`<label>${esc(p)}<input name="f${i}" value="${esc((k.facts||{})[p]||'')}"></label>`).join('')}
  <label>메모<textarea name="memo" rows="3">${esc(k.memo||'')}</textarea></label>${btns}</form>`);
@@ -572,7 +654,7 @@ async function importFile(f){
  st(fail?`가져오기 끝! (${fail}개는 옮기지 못했어요)`:'가져오기 완료! 모든 내용이 옮겨졌어요');toast('가져오기 완료');
 }
 function shootText(){
- const sc=scenesL(),all=shotsAll(),studio=chosenOf('sdm'),props=propsList();
+ const sc=scenesL(),all=shotsAll(),studio=chosenOf('studio')||chosenOf('sdm'),props=propsList();
  let t=`[스튜디오 촬영 시안]${studio?' '+studio.name:''}\n총 ${all.length}컷 (필수 ${all.filter(x=>x.prio!=='nice').length}컷)\n`;
  const grp=(name,outfit,memo,list)=>{if(!list.length)return;t+=`\n■ ${name}${outfit?' — '+outfit:''}\n`;if(memo)t+=`  (${memo.replace(/\n/g,' ')})\n`;list.forEach((x,i)=>{t+=`${i+1}. ${x.title}${x.prio!=='nice'?' ★필수':''}\n`;if(x.pose)t+=`   · 포즈·구도: ${x.pose}\n`;if(x.props)t+=`   · 소품: ${x.props}\n`;if(x.memo)t+=`   · 메모: ${x.memo.replace(/\n/g,' ')}\n`})};
  sc.forEach(s=>grp(s.name,s.outfit,s.memo,shotsOf(s.id)));grp('미분류','','',orphans());
@@ -590,8 +672,12 @@ document.addEventListener('click',async e=>{
  else if(a==='st'){const id=h.slice(2),v=b.dataset.v;put('cats',id,{...cd(id),st:v,chosen:v==='done'?(cd(id).chosen||''):''})}
  else if(a==='add')openForm(b.dataset.cat);
  else if(a==='edit'&&k)openForm(k.cat,pid);
- else if(a==='pick'&&k){const isC=cd(k.cat).chosen===pid;put('cats',k.cat,{...cd(k.cat),chosen:isC?'':pid,st:isC?'doing':'done'});toast(isC?'확정을 취소했어요':'확정했어요!')}
- else if(a==='del'&&k){if(!arm())return;location.hash='c-'+k.cat;if(cd(k.cat).chosen===pid)await put('cats',k.cat,{...cd(k.cat),chosen:'',st:'doing'});
+ else if(a==='pick'&&k){const isC=cd(k.cat).chosen===pid;put('cats',k.cat,{...cd(k.cat),chosen:isC?'':pid,st:isC?backSt(k.cat,pid):'done'});toast(isC?'확정을 취소했어요':'확정했어요!')}
+ else if(a==='short'&&k){const on=!isShort(k);await setShort(k.cat,{[pid]:on});toast(on?'예약 진행으로 올렸어요. 견적을 받으면 입력해 주세요':'후보로 내렸어요')}
+ else if(a==='shortpick')openShort(b.dataset.cat);
+ else if(a==='quote'&&k)openQuote(pid);
+ else if(a==='cmpall'){cmpAll=!cmpAll;render(true)}
+ else if(a==='del'&&k){if(!arm())return;location.hash='c-'+k.cat;if(cd(k.cat).chosen===pid)await put('cats',k.cat,{...cd(k.cat),chosen:'',st:backSt(k.cat,pid)});
   await dropThread(pid);(k.photos||[]).forEach(rmAsset);await del('cands',pid);toast('후보를 삭제했어요')}
  else if(a==='vote'&&k){const v=+b.dataset.v,vid=pid+'__'+sid(me);if(+(S.votes[vid]||{}).v===v)del('votes',vid);else put('votes',vid,{cand:pid,by:me,v})}
  else if(a==='like'&&sh){const vid=tid+'__'+sid(me);if(S.votes[vid])del('votes',vid);else put('votes',vid,{cand:tid,by:me,v:1})}
@@ -623,10 +709,17 @@ document.addEventListener('click',async e=>{
 });
 document.addEventListener('submit',async e=>{
  e.preventDefault();const f=e.target,fd=new FormData(f),T=n=>String(fd.get(n)||'').trim();
- if(f.id==='kf'){const cat=f.dataset.cat,c=catOf(cat),id=f.dataset.id||nid('k'),old=S.cands[id]||{},facts={};
-  c.pts.forEach((p,i)=>{const v=T('f'+i);if(v)facts[p]=v});
+ if(f.id==='kf'){const cat0=f.dataset.cat,c=catOf(cat0),id=f.dataset.id||nid('k'),old=S.cands[id]||{},facts={...(old.facts||{})};
+  c.pts.forEach((p,i)=>{const v=T('f'+i);if(v)facts[p]=v;else delete facts[p]});
+  const nc=catOf(T('cat')),cat=nc&&c.par&&nc.par===c.par?nc.id:cat0;
   const obj={...old,cat,name:T('name')||'이름 없음',price:+T('price')||0,deal:+T('deal')||0,area:T('area'),link:T('link'),memo:T('memo'),facts,photos:old.photos||[],by:old.by||me,at:old.at||Date.now()};
-  closeM();await put('cands',id,obj);if(!f.dataset.id)location.hash='p-'+id;}
+  closeM();await put('cands',id,obj);
+  if(f.dataset.id&&cat!==cat0){if(cd(cat0).chosen===id){await put('cats',cat0,{...cd(cat0),chosen:'',st:'doing'});if(!cd(cat).chosen)await put('cats',cat,{...cd(cat),chosen:id,st:'done'})}toast(`${catOf(cat).n} 탭으로 옮겼어요`)}
+  if(!f.dataset.id)location.hash='p-'+id;}
+ else if(f.id==='shf'){const cat=f.dataset.cat,sel=new Set(fd.getAll('k').map(String)),want={};candsOf(cat).forEach(k=>want[k.id]=sel.has(k.id));closeM();await setShort(cat,want);toast(sel.size?`예약 진행 ${sel.size}곳으로 정리했어요`:'예약 진행을 모두 비웠어요')}
+ else if(f.id==='qf'){const id=f.dataset.id,old=S.cands[id],c=old&&catOf(old.cat);if(!c)return;const qf={...(old.qfacts||{})},v=T('qdate');
+  (c.qpts||[]).forEach(([p],i)=>{const x=T('q'+i);if(x)qf[p]=x;else delete qf[p]});
+  closeM();await put('cands',id,{...old,quote:+T('quote')||0,qdate:okd(v)?v:'',qfacts:qf,qmemo:T('qmemo')});toast('견적을 저장했어요')}
  else if(f.id==='sf'){const v=T('date');closeM();await put('meta','main',{...(S.meta.main||{}),a:T('a'),b:T('b'),date:okd(v)?v:'',time:T('time'),total:+T('total')||0});toast('저장했어요')}
  else if(f.id==='scf'){const id=f.dataset.id||nid('c'),old=S.scenes[id]||{};closeM();await put('scenes',id,{...old,name:T('name')||'새 씬',outfit:T('outfit'),memo:T('memo'),ord:old.ord??Date.now()})}
  else if(f.id==='tf'){const id=f.dataset.id||nid('s'),old=S.shots[id]||{},file=fd.get('photo');let photo=old.photo||'';closeM();
@@ -636,7 +729,7 @@ document.addEventListener('submit',async e=>{
  else if(f.id==='nf'){const t=$('#nt').value.trim();if(!t)return;$('#nt').value='';$('#nt').blur();await put('notes',nid('n'),{cand:route().slice(2),by:me,text:t.slice(0,2000),at:Date.now()})}
 });
 document.addEventListener('change',e=>{
- const t=e.target;if(t.id==='impfile'){importFile(t.files[0]);t.value='';return}if(t.id==='sortSel'){sortMode=t.value;t.blur();render(true);return}if(t.name==='theme'){setTheme(t.value);return}if(t.id==='file'){upload([...t.files]);t.value='';return}
+ const t=e.target;if(t.name==='k'&&t.closest('#shf')){const e2=$('#shn');if(e2)e2.textContent=shortN(document.querySelectorAll('#shf input[name=k]:checked').length);return}if(t.id==='impfile'){importFile(t.files[0]);t.value='';return}if(t.id==='sortSel'){sortMode=t.value;t.blur();render(true);return}if(t.name==='theme'){setTheme(t.value);return}if(t.id==='file'){upload([...t.files]);t.value='';return}
  const f=t.dataset.f,h=route();if(!f||!h.startsWith('c-'))return;const id=h.slice(2);
  put('cats',id,{...cd(id),[f]:f==='plan'?(+t.value||0):t.value}).then(ok=>{if(ok)toast('저장했어요')});
 });
